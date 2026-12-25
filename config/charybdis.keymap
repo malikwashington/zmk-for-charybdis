@@ -53,6 +53,14 @@
     };
 
     behaviors {
+        // Click, or right-click while Shift is held
+        clk: click_shift_right_click {
+            compatible = "zmk,behavior-mod-morph";
+            #binding-cells = <0>;
+            bindings = <&mkp MB1>, <&mkp MB2>;
+            mods = <(MOD_LSFT|MOD_RSFT)>;
+        };
+
         // Home row modifiers: tap for the letter, hold for the modifier. They only combine with keys on
         // the other hand or the thumbs, so rolling over letters on one hand types them as normal.
         hml: home_row_mod_left {
@@ -140,10 +148,10 @@
             bindings = <
 &kp ESC    &kp N1  &kp N2  &kp N3  &kp N4  &kp N5    &kp N6  &kp N7  &kp N8     &kp N9   &kp N0    &kp BSPC
 &kp TAB    &kp Q   &kp W   &kp E   &kp R   &kp T     &kp Y   &kp U   &kp I      &kp O    &kp P     &kp BSLH
-&kp LSHFT  &kp A   &hml LCTRL S  &hml LALT D  &hml LGUI F  &kp G    &kp H  &hmr RGUI J  &hmr RALT K  &hmr RCTRL L  &kp SEMI  &kp SQT
+&kp ESC    &kp A   &hml LCTRL S  &hml LALT D  &hml LGUI F  &kp G    &kp H  &hmr RGUI J  &hmr RALT K  &hmr RCTRL L  &kp SEMI  &kp SQT
 &kp LCTRL  &kp Z   &kp X   &kp C   &kp V   &kp B     &kp N   &kp M   &kp COMMA  &kp DOT  &kp FSLH  &kp MINUS
                    &lt NUM BSPC  &kp LSHFT  &mo NAV   &kp RSHFT  &lt SYM SPACE
-                             &mkp MB1      &mkp MB2  &kp ENTER
+                             &kp ESC       &clk      &kp ENTER
             >;
 
             sensor-bindings = <&scroll_vertical_encoder &scroll_vertical_encoder>;
@@ -154,7 +162,7 @@
             bindings = <
 &none      &none      &none       &none         &none         &none     &none     &none      &none      &none      &none      &none
 &kp CAPS   &kp ESC    &kp C_MUTE  &kp C_VOL_DN  &kp C_VOL_UP  &kp TAB   &kp HOME  &kp PG_DN  &kp PG_UP  &kp END    &kp DEL    &none
-&kp LSHFT  &kp LSHFT  &kp LCTRL   &kp LALT      &kp LGUI      &none     &kp LEFT  &kp DOWN   &kp UP     &kp RIGHT  &kp ENTER  &none
+&kp ESC    &kp LSHFT  &kp LCTRL   &kp LALT      &kp LGUI      &none     &kp LEFT  &kp DOWN   &kp UP     &kp RIGHT  &kp ENTER  &none
 &kp LCTRL  &none      &none       &none         &none         &none     &none     &none      &none      &none      &none      &none
                                   &trans        &trans        &trans    &trans    &trans
                                                 &trans        &trans    &trans
@@ -168,7 +176,7 @@
             bindings = <
 &none      &none      &none      &none     &none     &none       &none      &none      &none      &none     &none     &none
 &none      &kp EXCL   &kp AT     &kp HASH  &kp DLLR  &kp PRCNT   &kp CARET  &kp AMPS   &kp STAR   &kp LPAR  &kp RPAR  &none
-&kp LSHFT  &kp GRAVE  &kp TILDE  &kp LBRC  &kp RBRC  &kp PIPE    &kp UNDER  &kp MINUS  &kp EQUAL  &kp PLUS  &kp SQT   &none
+&kp ESC    &kp GRAVE  &kp TILDE  &kp LBRC  &kp RBRC  &kp PIPE    &kp UNDER  &kp MINUS  &kp EQUAL  &kp PLUS  &kp SQT   &none
 &kp LCTRL  &none      &none      &kp LBKT  &kp RBKT  &kp BSLH    &none      &kp COLON  &none      &none     &kp DQT   &none
                                  &trans    &trans    &trans      &trans     &trans
                                            &trans    &trans      &trans
@@ -180,7 +188,7 @@
             bindings = <
 &none      &bt BT_SEL 0  &bt BT_SEL 1  &bt BT_SEL 2  &none   &none      &none      &none   &none   &none   &none      &bt BT_CLR
 &none      &none         &none         &none         &none   &none      &kp FSLH   &kp N7  &kp N8  &kp N9  &kp STAR   &none
-&kp LSHFT  &none         &none         &mkp MB2      &mkp MB1  &none    &kp MINUS  &kp N4  &kp N5  &kp N6  &kp PLUS   &none
+&kp ESC    &none         &none         &mkp MB2      &mkp MB1  &none    &kp MINUS  &kp N4  &kp N5  &kp N6  &kp PLUS   &none
 &kp LCTRL  &none         &none         &none         &none   &none      &kp DOT    &kp N1  &kp N2  &kp N3  &kp EQUAL  &none
                                        &trans        &trans  &trans     &trans     &kp N0
                                                      &trans  &trans     &trans

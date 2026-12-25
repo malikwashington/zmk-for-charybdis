@@ -12,19 +12,20 @@ and symbol can be typed without the number row or the outer columns, to try out 
 ├──────┼──────┼──────┼──────┼──────┼──────┤     ├──────┼──────┼──────┼──────┼──────┼──────┤
 │ Tab  │  Q   │  W   │  E   │  R   │  T   │     │  Y   │  U   │  I   │  O   │  P   │  \   │
 ├──────┼──────┼──────┼──────┼──────┼──────┤     ├──────┼──────┼──────┼──────┼──────┼──────┤
-│Shift │  A   │S/Ctl │D/Opt │F/Cmd │  G   │     │  H   │J/Cmd │K/Opt │L/Ctl │  ;   │  '   │
+│ Esc  │  A   │S/Ctl │D/Opt │F/Cmd │  G   │     │  H   │J/Cmd │K/Opt │L/Ctl │  ;   │  '   │
 ├──────┼──────┼──────┼──────┼──────┼──────┤     ├──────┼──────┼──────┼──────┼──────┼──────┤
 │ Ctrl │  Z   │  X   │  C   │  V   │  B   │     │  N   │  M   │  ,   │  .   │  /   │  -   │
 └──────┴──────┴──────┴──────┴──────┴──────┘     └──────┴──────┴──────┴──────┴──────┴──────┘
                      ┌──────┬──────┬──────┐     ┌──────┬──────┐
                      │Bk/NUM│Shift │ NAV  │     │Shift │Sp/SYM│
                      └──────┼──────┼──────┤     ├──────┼──────┘
-                            │Click │RClick│     │Enter │
+                            │ Esc  │Click │     │Enter │
                             └──────┴──────┘     └──────┘
 ```
 
 - `S/Ctl`, `D/Opt`, `F/Cmd` and `J/Cmd`, `K/Opt`, `L/Ctl`: tap for the letter, hold for the modifier. Use the hand
   opposite the letter you want: Cmd + C is hold J, press C. To repeat a letter, tap it, then hold it.
+- `Click` right-clicks while Shift is held. For a real Shift + click, hold Backspace and Shift, then press F.
 - Each thumb has a Shift, so capitals can use the hand opposite the letter.
 - `Sp/SYM`: tap for Space, hold for the symbol layer.
 - `Bk/NUM`: tap for Backspace, hold for the number pad. Tap then hold to repeat Backspace.
@@ -32,7 +33,7 @@ and symbol can be typed without the number row or the outer columns, to try out 
 - **Caps word: press F and J together.** Letters come out as capitals until you press Space, Enter or almost
   any other key. Letters, digits, `_` and Backspace keep it on, so `MAX_RETRY_2` works in one go. `-` ends it.
 
-## SYM (hold Space)
+## SYM (hold Space, right thumb)
 
 ```text
 ┌──────┬──────┬──────┬──────┬──────┬──────┐     ┌──────┬──────┬──────┬──────┬──────┬──────┐
@@ -40,22 +41,23 @@ and symbol can be typed without the number row or the outer columns, to try out 
 ├──────┼──────┼──────┼──────┼──────┼──────┤     ├──────┼──────┼──────┼──────┼──────┼──────┤
 │      │  !   │  @   │  #   │  $   │  %   │     │  ^   │  &   │  *   │  (   │  )   │      │
 ├──────┼──────┼──────┼──────┼──────┼──────┤     ├──────┼──────┼──────┼──────┼──────┼──────┤
-│Shift │  `   │  ~   │  {   │  }   │  |   │     │  _   │  -   │  =   │  +   │  '   │      │
+│ Esc  │  `   │  ~   │  {   │  }   │  |   │     │  _   │  -   │  =   │  +   │  '   │      │
 ├──────┼──────┼──────┼──────┼──────┼──────┤     ├──────┼──────┼──────┼──────┼──────┼──────┤
 │ Ctrl │      │      │  [   │  ]   │  \   │     │      │  :   │      │      │  "   │      │
 └──────┴──────┴──────┴──────┴──────┴──────┘     └──────┴──────┴──────┴──────┴──────┴──────┘
                      ┌──────┬──────┬──────┐     ┌──────┬──────┐
-                     │ Bksp │Shift │ NAV  │     │Shift │ held │
+                     │ Bksp │Shift │ NAV  │     │Shift │[HOLD]│
                      └──────┼──────┼──────┤     ├──────┼──────┘
-                            │Click │RClick│     │Enter │
+                            │ Esc  │Click │     │Enter │
                             └──────┴──────┘     └──────┘
 ```
 
+- `(` and `)` are on O and P.
 - The top row matches Shift + number, so `!` to `)` are in the columns you already know.
 - `{ }` and `[ ]` are under the left middle and index fingers.
 - `;` `,` `.` `/` and their shifted versions stay on the base layer.
 
-## NAV (hold the left thumb key)
+## NAV (hold NAV, left thumb)
 
 ```text
 ┌──────┬──────┬──────┬──────┬──────┬──────┐     ┌──────┬──────┬──────┬──────┬──────┬──────┐
@@ -63,14 +65,14 @@ and symbol can be typed without the number row or the outer columns, to try out 
 ├──────┼──────┼──────┼──────┼──────┼──────┤     ├──────┼──────┼──────┼──────┼──────┼──────┤
 │ Caps │ Esc  │ Mute │ Vol- │ Vol+ │ Tab  │     │ Home │ PgDn │ PgUp │ End  │ Del  │      │
 ├──────┼──────┼──────┼──────┼──────┼──────┤     ├──────┼──────┼──────┼──────┼──────┼──────┤
-│Shift │Shift │ Ctrl │ Opt  │ Cmd  │      │     │  ←   │  ↓   │  ↑   │  →   │Enter │      │
+│ Esc  │Shift │ Ctrl │ Opt  │ Cmd  │      │     │  ←   │  ↓   │  ↑   │  →   │Enter │      │
 ├──────┼──────┼──────┼──────┼──────┼──────┤     ├──────┼──────┼──────┼──────┼──────┼──────┤
 │ Ctrl │      │      │      │      │      │     │      │      │      │      │      │      │
 └──────┴──────┴──────┴──────┴──────┴──────┘     └──────┴──────┴──────┴──────┴──────┴──────┘
                      ┌──────┬──────┬──────┐     ┌──────┬──────┐
-                     │ Bksp │Shift │ held │     │Shift │Space │
+                     │ Bksp │Shift │[HOLD]│     │Shift │Space │
                      └──────┼──────┼──────┤     ├──────┼──────┘
-                            │Click │RClick│     │Enter │
+                            │ Esc  │Click │     │Enter │
                             └──────┴──────┘     └──────┘
 ```
 
@@ -79,7 +81,7 @@ and symbol can be typed without the number row or the outer columns, to try out 
 - The trackball scrolls while this is held.
 - The left home row holds Shift, Ctrl, Opt and Cmd, so Cmd + arrow and Shift + Opt + arrow are easy.
 
-## NUM (hold Backspace)
+## NUM (hold Backspace, left thumb)
 
 ```text
 ┌──────┬──────┬──────┬──────┬──────┬──────┐     ┌──────┬──────┬──────┬──────┬──────┬──────┐
@@ -87,14 +89,14 @@ and symbol can be typed without the number row or the outer columns, to try out 
 ├──────┼──────┼──────┼──────┼──────┼──────┤     ├──────┼──────┼──────┼──────┼──────┼──────┤
 │      │      │      │      │      │      │     │  /   │  7   │  8   │  9   │  *   │      │
 ├──────┼──────┼──────┼──────┼──────┼──────┤     ├──────┼──────┼──────┼──────┼──────┼──────┤
-│Shift │      │      │RClick│Click │      │     │  -   │  4   │  5   │  6   │  +   │      │
+│ Esc  │      │      │RClick│Click │      │     │  -   │  4   │  5   │  6   │  +   │      │
 ├──────┼──────┼──────┼──────┼──────┼──────┤     ├──────┼──────┼──────┼──────┼──────┼──────┤
 │ Ctrl │      │      │      │      │      │     │  .   │  1   │  2   │  3   │  =   │      │
 └──────┴──────┴──────┴──────┴──────┴──────┘     └──────┴──────┴──────┴──────┴──────┴──────┘
                      ┌──────┬──────┬──────┐     ┌──────┬──────┐
-                     │ held │Shift │ NAV  │     │Shift │  0   │
+                     │[HOLD]│Shift │ NAV  │     │Shift │  0   │
                      └──────┼──────┼──────┤     ├──────┼──────┘
-                            │Click │RClick│     │Enter │
+                            │ Esc  │Click │     │Enter │
                             └──────┴──────┘     └──────┘
 ```
 
