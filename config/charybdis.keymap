@@ -10,7 +10,7 @@
 
 #define BASE 0
 #define NAV 1 // the trackball scrolls on layer 1: scroll-layers in charybdis_right.overlay
-#define SYM 2
+#define SYM 2 // the pointer runs at half speed on layer 2: snipe-layers, same file
 #define NUM 3
 
 

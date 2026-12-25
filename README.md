@@ -48,6 +48,7 @@ and symbol can be typed without the number row or the outer columns, to try out 
                             └──────┴──────┘     └──────┘
 ```
 
+- The trackball moves the pointer at half speed while this is held.
 - The top row matches Shift + number, so `!` to `)` are in the columns you already know.
 - `{ }` and `[ ]` are under the left middle and index fingers.
 - `;` `,` `.` `/` and their shifted versions stay on the base layer.
