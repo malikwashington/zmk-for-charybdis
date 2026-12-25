@@ -17,7 +17,7 @@ and symbol can be typed without the number row or the outer columns, to try out 
 │ Ctrl │  Z   │  X   │  C   │  V   │  B   │     │  N   │  M   │  ,   │  .   │  /   │  -   │
 └──────┴──────┴──────┴──────┴──────┴──────┘     └──────┴──────┴──────┴──────┴──────┴──────┘
                      ┌──────┬──────┬──────┐     ┌──────┬──────┐
-                     │Shift │Bk/NUM│ NAV  │     │ Cmd  │Sp/SYM│
+                     │Shift │Bk/NUM│ NAV  │     │Shift │Sp/SYM│
                      └──────┼──────┼──────┤     ├──────┼──────┘
                             │Click │RClick│     │Enter │
                             └──────┴──────┘     └──────┘
@@ -25,6 +25,7 @@ and symbol can be typed without the number row or the outer columns, to try out 
 
 - `S/Ctl`, `D/Opt`, `F/Cmd` and `J/Cmd`, `K/Opt`, `L/Ctl`: tap for the letter, hold for the modifier. Use the hand
   opposite the letter you want: Cmd + C is hold J, press C. To repeat a letter, tap it, then hold it.
+- Each thumb has a Shift, so capitals can use the hand opposite the letter.
 - `Sp/SYM`: tap for Space, hold for the symbol layer.
 - `Bk/NUM`: tap for Backspace, hold for the number pad. Tap then hold to repeat Backspace.
 - `NAV`: hold for the navigation layer. Let go to return to typing.
@@ -44,7 +45,7 @@ and symbol can be typed without the number row or the outer columns, to try out 
 │ Ctrl │      │      │  [   │  ]   │  \   │     │      │  :   │      │      │  "   │      │
 └──────┴──────┴──────┴──────┴──────┴──────┘     └──────┴──────┴──────┴──────┴──────┴──────┘
                      ┌──────┬──────┬──────┐     ┌──────┬──────┐
-                     │Shift │ Bksp │ NAV  │     │ Cmd  │ held │
+                     │Shift │ Bksp │ NAV  │     │Shift │ held │
                      └──────┼──────┼──────┤     ├──────┼──────┘
                             │Click │RClick│     │Enter │
                             └──────┴──────┘     └──────┘
@@ -67,7 +68,7 @@ and symbol can be typed without the number row or the outer columns, to try out 
 │ Ctrl │      │      │      │      │      │     │      │      │      │      │      │      │
 └──────┴──────┴──────┴──────┴──────┴──────┘     └──────┴──────┴──────┴──────┴──────┴──────┘
                      ┌──────┬──────┬──────┐     ┌──────┬──────┐
-                     │Shift │ Bksp │ held │     │ Cmd  │Space │
+                     │Shift │ Bksp │ held │     │Shift │Space │
                      └──────┼──────┼──────┤     ├──────┼──────┘
                             │Click │RClick│     │Enter │
                             └──────┴──────┘     └──────┘
@@ -91,7 +92,7 @@ and symbol can be typed without the number row or the outer columns, to try out 
 │ Ctrl │      │      │      │      │      │     │  .   │  1   │  2   │  3   │  =   │      │
 └──────┴──────┴──────┴──────┴──────┴──────┘     └──────┴──────┴──────┴──────┴──────┴──────┘
                      ┌──────┬──────┬──────┐     ┌──────┬──────┐
-                     │Shift │ held │ NAV  │     │ Cmd  │  0   │
+                     │Shift │ held │ NAV  │     │Shift │  0   │
                      └──────┼──────┼──────┤     ├──────┼──────┘
                             │Click │RClick│     │Enter │
                             └──────┴──────┘     └──────┘
@@ -107,7 +108,7 @@ and symbol can be typed without the number row or the outer columns, to try out 
 | Board | What goes away | What it takes |
 |---|---|---|
 | 3x6 | Number row | A new place for the Bluetooth keys; digits are on NUM |
-| 3x5 | Number row and both outer columns | The same; Shift is on the thumb, Ctrl on the home row, the rest on SYM and NAV |
+| 3x5 | Number row and both outer columns | The same; Shift is on the thumbs, Ctrl on the home row, the rest on SYM and NAV |
 
 Smaller boards usually have fewer thumb keys too, so Enter and the mouse buttons may go too. Enter is also
 on NAV, and the mouse buttons are also on NUM.
