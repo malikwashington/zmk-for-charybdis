@@ -29,6 +29,8 @@ and symbol can be typed without the number row or the outer columns, to try out 
 - `Sp/SYM`: tap for Space, hold for the symbol layer.
 - `Bk/NUM`: tap for Backspace, hold for the number pad. Tap then hold to repeat Backspace.
 - `Es/NAV`: tap for Esc, hold for the navigation layer.
+- Holds have a short delay so fast typing doesn't set them off: 0.2 s for the layer keys, 0.28 s for the
+  modifiers. Release sooner and you get the tap.
 - **Caps word: press F and J together.** Letters come out as capitals until you press Space, Enter or almost
   any other key. Letters, digits, `_` and Backspace keep it on, so `MAX_RETRY_2` works in one go. `-` ends it.
 
