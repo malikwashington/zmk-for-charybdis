@@ -17,7 +17,7 @@ and symbol can be typed without the number row or the outer columns, to try out 
 │ Ctrl │  Z   │  X   │  C   │  V   │  B   │     │  N   │  M   │  ,   │  .   │  /   │  -   │
 └──────┴──────┴──────┴──────┴──────┴──────┘     └──────┴──────┴──────┴──────┴──────┴──────┘
                      ┌──────┬──────┬──────┐     ┌──────┬──────┐
-                     │Shift │Bk/NUM│ NAV  │     │Shift │Sp/SYM│
+                     │Bk/NUM│Shift │ NAV  │     │Shift │Sp/SYM│
                      └──────┼──────┼──────┤     ├──────┼──────┘
                             │Click │RClick│     │Enter │
                             └──────┴──────┘     └──────┘
@@ -45,7 +45,7 @@ and symbol can be typed without the number row or the outer columns, to try out 
 │ Ctrl │      │      │  [   │  ]   │  \   │     │      │  :   │      │      │  "   │      │
 └──────┴──────┴──────┴──────┴──────┴──────┘     └──────┴──────┴──────┴──────┴──────┴──────┘
                      ┌──────┬──────┬──────┐     ┌──────┬──────┐
-                     │Shift │ Bksp │ NAV  │     │Shift │ held │
+                     │ Bksp │Shift │ NAV  │     │Shift │ held │
                      └──────┼──────┼──────┤     ├──────┼──────┘
                             │Click │RClick│     │Enter │
                             └──────┴──────┘     └──────┘
@@ -68,7 +68,7 @@ and symbol can be typed without the number row or the outer columns, to try out 
 │ Ctrl │      │      │      │      │      │     │      │      │      │      │      │      │
 └──────┴──────┴──────┴──────┴──────┴──────┘     └──────┴──────┴──────┴──────┴──────┴──────┘
                      ┌──────┬──────┬──────┐     ┌──────┬──────┐
-                     │Shift │ Bksp │ held │     │Shift │Space │
+                     │ Bksp │Shift │ held │     │Shift │Space │
                      └──────┼──────┼──────┤     ├──────┼──────┘
                             │Click │RClick│     │Enter │
                             └──────┴──────┘     └──────┘
@@ -92,7 +92,7 @@ and symbol can be typed without the number row or the outer columns, to try out 
 │ Ctrl │      │      │      │      │      │     │  .   │  1   │  2   │  3   │  =   │      │
 └──────┴──────┴──────┴──────┴──────┴──────┘     └──────┴──────┴──────┴──────┴──────┴──────┘
                      ┌──────┬──────┬──────┐     ┌──────┬──────┐
-                     │Shift │ held │ NAV  │     │Shift │  0   │
+                     │ held │Shift │ NAV  │     │Shift │  0   │
                      └──────┼──────┼──────┤     ├──────┼──────┘
                             │Click │RClick│     │Enter │
                             └──────┴──────┘     └──────┘

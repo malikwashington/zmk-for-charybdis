@@ -142,7 +142,7 @@
 &kp TAB    &kp Q   &kp W   &kp E   &kp R   &kp T     &kp Y   &kp U   &kp I      &kp O    &kp P     &kp BSLH
 &kp LSHFT  &kp A   &hml LCTRL S  &hml LALT D  &hml LGUI F  &kp G    &kp H  &hmr RGUI J  &hmr RALT K  &hmr RCTRL L  &kp SEMI  &kp SQT
 &kp LCTRL  &kp Z   &kp X   &kp C   &kp V   &kp B     &kp N   &kp M   &kp COMMA  &kp DOT  &kp FSLH  &kp MINUS
-                   &kp LSHFT  &lt NUM BSPC  &mo NAV   &kp RSHFT  &lt SYM SPACE
+                   &lt NUM BSPC  &kp LSHFT  &mo NAV   &kp RSHFT  &lt SYM SPACE
                              &mkp MB1      &mkp MB2  &kp ENTER
             >;
 
