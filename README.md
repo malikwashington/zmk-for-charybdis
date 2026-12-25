@@ -17,19 +17,18 @@ and symbol can be typed without the number row or the outer columns, to try out 
 │ Ctrl │  Z   │  X   │  C   │  V   │  B   │     │  N   │  M   │  ,   │  .   │  /   │  -   │
 └──────┴──────┴──────┴──────┴──────┴──────┘     └──────┴──────┴──────┴──────┴──────┴──────┘
                      ┌──────┬──────┬──────┐     ┌──────┬──────┐
-                     │Bk/NUM│Shift │ NAV  │     │Shift │Sp/SYM│
+                     │Bk/NUM│Shift │RClick│     │Shift │Sp/SYM│
                      └──────┼──────┼──────┤     ├──────┼──────┘
-                            │ Esc  │Click │     │Enter │
+                            │Es/NAV│Click │     │Enter │
                             └──────┴──────┘     └──────┘
 ```
 
 - `S/Ctl`, `D/Opt`, `F/Cmd` and `J/Cmd`, `K/Opt`, `L/Ctl`: tap for the letter, hold for the modifier. Use the hand
   opposite the letter you want: Cmd + C is hold J, press C. To repeat a letter, tap it, then hold it.
-- `Click` right-clicks while Shift is held. For a real Shift + click, hold Backspace and Shift, then press F.
 - Each thumb has a Shift, so capitals can use the hand opposite the letter.
 - `Sp/SYM`: tap for Space, hold for the symbol layer.
 - `Bk/NUM`: tap for Backspace, hold for the number pad. Tap then hold to repeat Backspace.
-- `NAV`: hold for the navigation layer. Let go to return to typing.
+- `Es/NAV`: tap for Esc, hold for the navigation layer.
 - **Caps word: press F and J together.** Letters come out as capitals until you press Space, Enter or almost
   any other key. Letters, digits, `_` and Backspace keep it on, so `MAX_RETRY_2` works in one go. `-` ends it.
 
@@ -46,7 +45,7 @@ and symbol can be typed without the number row or the outer columns, to try out 
 │ Ctrl │      │      │  [   │  ]   │  \   │     │      │  :   │      │      │  "   │      │
 └──────┴──────┴──────┴──────┴──────┴──────┘     └──────┴──────┴──────┴──────┴──────┴──────┘
                      ┌──────┬──────┬──────┐     ┌──────┬──────┐
-                     │ Bksp │Shift │ NAV  │     │Shift │[HOLD]│
+                     │ Bksp │Shift │RClick│     │Shift │[HOLD]│
                      └──────┼──────┼──────┤     ├──────┼──────┘
                             │ Esc  │Click │     │Enter │
                             └──────┴──────┘     └──────┘
@@ -57,7 +56,7 @@ and symbol can be typed without the number row or the outer columns, to try out 
 - `{ }` and `[ ]` are under the left middle and index fingers.
 - `;` `,` `.` `/` and their shifted versions stay on the base layer.
 
-## NAV (hold NAV, left thumb)
+## NAV (hold Esc, left thumb)
 
 ```text
 ┌──────┬──────┬──────┬──────┬──────┬──────┐     ┌──────┬──────┬──────┬──────┬──────┬──────┐
@@ -70,9 +69,9 @@ and symbol can be typed without the number row or the outer columns, to try out 
 │ Ctrl │      │      │      │      │      │     │      │      │      │      │      │      │
 └──────┴──────┴──────┴──────┴──────┴──────┘     └──────┴──────┴──────┴──────┴──────┴──────┘
                      ┌──────┬──────┬──────┐     ┌──────┬──────┐
-                     │ Bksp │Shift │[HOLD]│     │Shift │Space │
+                     │ Bksp │Shift │RClick│     │Shift │Space │
                      └──────┼──────┼──────┤     ├──────┼──────┘
-                            │ Esc  │Click │     │Enter │
+                            │[HOLD]│Click │     │Enter │
                             └──────┴──────┘     └──────┘
 ```
 
@@ -94,7 +93,7 @@ and symbol can be typed without the number row or the outer columns, to try out 
 │ Ctrl │      │      │      │      │      │     │  .   │  1   │  2   │  3   │  =   │      │
 └──────┴──────┴──────┴──────┴──────┴──────┘     └──────┴──────┴──────┴──────┴──────┴──────┘
                      ┌──────┬──────┬──────┐     ┌──────┬──────┐
-                     │[HOLD]│Shift │ NAV  │     │Shift │  0   │
+                     │[HOLD]│Shift │RClick│     │Shift │  0   │
                      └──────┼──────┼──────┤     ├──────┼──────┘
                             │ Esc  │Click │     │Enter │
                             └──────┴──────┘     └──────┘
