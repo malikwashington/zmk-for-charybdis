@@ -12,17 +12,19 @@ and symbol can be typed without the number row or the outer columns, to try out 
 ├──────┼──────┼──────┼──────┼──────┼──────┤     ├──────┼──────┼──────┼──────┼──────┼──────┤
 │ Tab  │  Q   │  W   │  E   │  R   │  T   │     │  Y   │  U   │  I   │  O   │  P   │  \   │
 ├──────┼──────┼──────┼──────┼──────┼──────┤     ├──────┼──────┼──────┼──────┼──────┼──────┤
-│Shift │  A   │  S   │  D   │  F   │  G   │     │  H   │  J   │  K   │  L   │  ;   │  '   │
+│Shift │  A   │S/Ctl │D/Opt │F/Cmd │  G   │     │  H   │J/Cmd │K/Opt │L/Ctl │  ;   │  '   │
 ├──────┼──────┼──────┼──────┼──────┼──────┤     ├──────┼──────┼──────┼──────┼──────┼──────┤
 │ Ctrl │  Z   │  X   │  C   │  V   │  B   │     │  N   │  M   │  ,   │  .   │  /   │  -   │
 └──────┴──────┴──────┴──────┴──────┴──────┘     └──────┴──────┴──────┴──────┴──────┴──────┘
                      ┌──────┬──────┬──────┐     ┌──────┬──────┐
-                     │ Opt  │Bk/NUM│ NAV  │     │ Cmd  │Sp/SYM│
+                     │Shift │Bk/NUM│ NAV  │     │ Cmd  │Sp/SYM│
                      └──────┼──────┼──────┤     ├──────┼──────┘
                             │Click │RClick│     │Enter │
                             └──────┴──────┘     └──────┘
 ```
 
+- `S/Ctl`, `D/Opt`, `F/Cmd` and `J/Cmd`, `K/Opt`, `L/Ctl`: tap for the letter, hold for the modifier. Use the hand
+  opposite the letter you want: Cmd + C is hold J, press C. To repeat a letter, tap it, then hold it.
 - `Sp/SYM`: tap for Space, hold for the symbol layer.
 - `Bk/NUM`: tap for Backspace, hold for the number pad. Tap then hold to repeat Backspace.
 - `NAV`: hold for the navigation layer. Let go to return to typing.
@@ -42,13 +44,12 @@ and symbol can be typed without the number row or the outer columns, to try out 
 │ Ctrl │      │      │  [   │  ]   │  \   │     │      │  :   │      │      │  "   │      │
 └──────┴──────┴──────┴──────┴──────┴──────┘     └──────┴──────┴──────┴──────┴──────┴──────┘
                      ┌──────┬──────┬──────┐     ┌──────┬──────┐
-                     │ Opt  │ Bksp │ NAV  │     │ Cmd  │ held │
+                     │Shift │ Bksp │ NAV  │     │ Cmd  │ held │
                      └──────┼──────┼──────┤     ├──────┼──────┘
                             │Click │RClick│     │Enter │
                             └──────┴──────┘     └──────┘
 ```
 
-- The trackball moves the pointer at half speed while this is held.
 - The top row matches Shift + number, so `!` to `)` are in the columns you already know.
 - `{ }` and `[ ]` are under the left middle and index fingers.
 - `;` `,` `.` `/` and their shifted versions stay on the base layer.
@@ -57,16 +58,16 @@ and symbol can be typed without the number row or the outer columns, to try out 
 
 ```text
 ┌──────┬──────┬──────┬──────┬──────┬──────┐     ┌──────┬──────┬──────┬──────┬──────┬──────┐
-│  F1  │  F2  │  F3  │  F4  │  F5  │  F6  │     │  F7  │  F8  │  F9  │ F10  │ F11  │ F12  │
+│      │      │      │      │      │      │     │      │      │      │      │      │      │
 ├──────┼──────┼──────┼──────┼──────┼──────┤     ├──────┼──────┼──────┼──────┼──────┼──────┤
 │ Caps │ Esc  │ Mute │ Vol- │ Vol+ │ Tab  │     │ Home │ PgDn │ PgUp │ End  │ Del  │      │
 ├──────┼──────┼──────┼──────┼──────┼──────┤     ├──────┼──────┼──────┼──────┼──────┼──────┤
-│Shift │ Ctrl │ Opt  │ Cmd  │Shift │      │     │  ←   │  ↓   │  ↑   │  →   │Enter │      │
+│Shift │Shift │ Ctrl │ Opt  │ Cmd  │      │     │  ←   │  ↓   │  ↑   │  →   │Enter │      │
 ├──────┼──────┼──────┼──────┼──────┼──────┤     ├──────┼──────┼──────┼──────┼──────┼──────┤
 │ Ctrl │      │      │      │      │      │     │      │      │      │      │      │      │
 └──────┴──────┴──────┴──────┴──────┴──────┘     └──────┴──────┴──────┴──────┴──────┴──────┘
                      ┌──────┬──────┬──────┐     ┌──────┬──────┐
-                     │ Opt  │ Bksp │ held │     │ Cmd  │Space │
+                     │Shift │ Bksp │ held │     │ Cmd  │Space │
                      └──────┼──────┼──────┤     ├──────┼──────┘
                             │Click │RClick│     │Enter │
                             └──────┴──────┘     └──────┘
@@ -75,7 +76,7 @@ and symbol can be typed without the number row or the outer columns, to try out 
 - Arrows are on H J K L, as in vim. The key above each one goes further the same way: Home, Page Down,
   Page Up, End.
 - The trackball scrolls while this is held.
-- The left home row holds Ctrl, Opt, Cmd and Shift, so Cmd + arrow and Shift + Opt + arrow are easy.
+- The left home row holds Shift, Ctrl, Opt and Cmd, so Cmd + arrow and Shift + Opt + arrow are easy.
 
 ## NUM (hold Backspace)
 
@@ -83,32 +84,33 @@ and symbol can be typed without the number row or the outer columns, to try out 
 ┌──────┬──────┬──────┬──────┬──────┬──────┐     ┌──────┬──────┬──────┬──────┬──────┬──────┐
 │      │ BT1  │ BT2  │ BT3  │      │      │     │      │      │      │      │      │BTclr │
 ├──────┼──────┼──────┼──────┼──────┼──────┤     ├──────┼──────┼──────┼──────┼──────┼──────┤
-│      │  F1  │  F2  │  F3  │  F4  │  F5  │     │  /   │  7   │  8   │  9   │  *   │      │
+│      │      │      │      │      │      │     │  /   │  7   │  8   │  9   │  *   │      │
 ├──────┼──────┼──────┼──────┼──────┼──────┤     ├──────┼──────┼──────┼──────┼──────┼──────┤
-│Shift │  F6  │  F7  │  F8  │  F9  │ F10  │     │  -   │  4   │  5   │  6   │  +   │      │
+│Shift │      │      │RClick│Click │      │     │  -   │  4   │  5   │  6   │  +   │      │
 ├──────┼──────┼──────┼──────┼──────┼──────┤     ├──────┼──────┼──────┼──────┼──────┼──────┤
-│ Ctrl │ F11  │ F12  │      │      │      │     │  .   │  1   │  2   │  3   │  =   │      │
+│ Ctrl │      │      │      │      │      │     │  .   │  1   │  2   │  3   │  =   │      │
 └──────┴──────┴──────┴──────┴──────┴──────┘     └──────┴──────┴──────┴──────┴──────┴──────┘
                      ┌──────┬──────┬──────┐     ┌──────┬──────┐
-                     │ Opt  │ held │ NAV  │     │ Cmd  │  0   │
+                     │Shift │ held │ NAV  │     │ Cmd  │  0   │
                      └──────┼──────┼──────┤     ├──────┼──────┘
                             │Click │RClick│     │Enter │
                             └──────┴──────┘     └──────┘
 ```
 
 - The right hand is a number pad, with 0 on the right thumb and `/ * - + . =` around the digits.
-- The left hand has the F-keys. `BT1` to `BT3` pick a paired computer.
+- The trackball moves the pointer at half speed while this is held. Click with F, right-click with D.
+- `BT1` to `BT3` pick a paired computer.
 - `BTclr`, which erases a pairing, is in the far corner, away from the `BT` keys.
 
 ## On a smaller board
 
 | Board | What goes away | What it takes |
 |---|---|---|
-| 3x6 | Number row | Nothing new: digits are on NUM |
-| 3x5 | Number row and both outer columns | A new home for Shift and Ctrl on the base layer, usually by holding home-row letters |
+| 3x6 | Number row | A new place for the Bluetooth keys; digits are on NUM |
+| 3x5 | Number row and both outer columns | The same; Shift is on the thumb, Ctrl on the home row, the rest on SYM and NAV |
 
-Smaller boards usually have fewer thumb keys too, so Enter and the mouse buttons may also need to move. Enter
-is already on NAV.
+Smaller boards usually have fewer thumb keys too, so Enter and the mouse buttons may go too. Enter is also
+on NAV, and the mouse buttons are also on NUM.
 
 ## Changing it
 
