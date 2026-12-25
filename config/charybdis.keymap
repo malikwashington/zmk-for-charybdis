@@ -53,24 +53,6 @@
     };
 
     behaviors {
-        // Space, or Tab while Shift is held. The Shift is dropped, so it's a plain Tab.
-        space_tab: space_shift_tab {
-            compatible = "zmk,behavior-mod-morph";
-            #binding-cells = <0>;
-            bindings = <&kp SPACE>, <&kp TAB>;
-            mods = <(MOD_LSFT|MOD_RSFT)>;
-        };
-
-        // &lt with space_tab as the tap; the second parameter is unused
-        lt_spc: layer_tap_space {
-            compatible = "zmk,behavior-hold-tap";
-            #binding-cells = <2>;
-            bindings = <&mo>, <&space_tab>;
-            flavor = "balanced";
-            tapping-term-ms = <200>;
-            quick-tap-ms = <150>;
-        };
-
         // Home row modifiers: tap for the letter, hold for the modifier. They only combine with keys on
         // the other hand or the thumbs, so rolling over letters on one hand types them as normal.
         hml: home_row_mod_left {
@@ -160,7 +142,7 @@
 &kp TAB    &kp Q   &kp W   &kp E   &kp R   &kp T     &kp Y   &kp U   &kp I      &kp O    &kp P     &kp BSLH
 &kp ESC    &kp A   &hml LCTRL S  &hml LALT D  &hml LGUI F  &kp G    &kp H  &hmr RGUI J  &hmr RALT K  &hmr RCTRL L  &kp SEMI  &kp SQT
 &kp LCTRL  &kp Z   &kp X   &kp C   &kp V   &kp B     &kp N   &kp M   &kp COMMA  &kp DOT  &kp FSLH  &kp MINUS
-                   &lt NUM BSPC  &kp LSHFT  &mkp MB2   &kp RSHFT  &lt_spc SYM 0
+                   &lt NUM BSPC  &kp LSHFT  &mkp MB2   &kp RSHFT  &lt SYM SPACE
                              &lt NAV ESC   &mkp MB1  &kp ENTER
             >;
 

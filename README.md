@@ -26,7 +26,7 @@ and symbol can be typed without the number row or the outer columns, to try out 
 - `S/Ctl`, `D/Opt`, `F/Cmd` and `J/Cmd`, `K/Opt`, `L/Ctl`: tap for the letter, hold for the modifier. Use the hand
   opposite the letter you want: Cmd + C is hold J, press C. To repeat a letter, tap it, then hold it.
 - Each thumb has a Shift, so capitals can use the hand opposite the letter.
-- `Sp/SYM`: tap for Space, hold for the symbol layer. Shift + Space is Tab; for Shift + Tab, use the Tab key.
+- `Sp/SYM`: tap for Space, hold for the symbol layer.
 - `Bk/NUM`: tap for Backspace, hold for the number pad. Tap then hold to repeat Backspace.
 - `Es/NAV`: tap for Esc, hold for the navigation layer.
 - **Caps word: press F and J together.** Letters come out as capitals until you press Space, Enter or almost
