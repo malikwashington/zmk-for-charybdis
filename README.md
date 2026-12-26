@@ -17,9 +17,9 @@ and symbol can be typed without the number row or the outer columns, to try out 
 │ Ctrl │  Z   │  X   │  C   │  V   │  B   │     │  N   │  M   │  ,   │  .   │  /   │  -   │
 └──────┴──────┴──────┴──────┴──────┴──────┘     └──────┴──────┴──────┴──────┴──────┴──────┘
                      ┌──────┬──────┬──────┐     ┌──────┬──────┐
-                     │Es/NAV│Shift │RClick│     │Shift │Sp/SYM│
+                     │Bk/NUM│Shift │RClick│     │Shift │Sp/SYM│
                      └──────┼──────┼──────┤     ├──────┼──────┘
-                            │Bk/NUM│Click │     │Enter │
+                            │Es/NAV│Click │     │Enter │
                             └──────┴──────┘     └──────┘
 ```
 
@@ -49,9 +49,9 @@ and symbol can be typed without the number row or the outer columns, to try out 
 │ Ctrl │      │      │  [   │  ]   │  \   │     │      │  :   │      │      │  "   │      │
 └──────┴──────┴──────┴──────┴──────┴──────┘     └──────┴──────┴──────┴──────┴──────┴──────┘
                      ┌──────┬──────┬──────┐     ┌──────┬──────┐
-                     │ Esc  │Shift │RClick│     │Shift │[HOLD]│
+                     │ Bksp │Shift │RClick│     │Shift │[HOLD]│
                      └──────┼──────┼──────┤     ├──────┼──────┘
-                            │ Bksp │Click │     │Enter │
+                            │ Esc  │Click │     │Enter │
                             └──────┴──────┘     └──────┘
 ```
 
@@ -73,9 +73,9 @@ and symbol can be typed without the number row or the outer columns, to try out 
 │ Ctrl │      │      │      │      │      │     │      │      │      │      │      │      │
 └──────┴──────┴──────┴──────┴──────┴──────┘     └──────┴──────┴──────┴──────┴──────┴──────┘
                      ┌──────┬──────┬──────┐     ┌──────┬──────┐
-                     │[HOLD]│Shift │RClick│     │Shift │ Tab  │
+                     │ Bksp │Shift │RClick│     │Shift │ Tab  │
                      └──────┼──────┼──────┤     ├──────┼──────┘
-                            │ Bksp │Click │     │Enter │
+                            │[HOLD]│Click │     │Enter │
                             └──────┴──────┘     └──────┘
 ```
 
@@ -98,9 +98,9 @@ and symbol can be typed without the number row or the outer columns, to try out 
 │ Ctrl │      │      │      │      │      │     │  .   │  1   │  2   │  3   │  =   │      │
 └──────┴──────┴──────┴──────┴──────┴──────┘     └──────┴──────┴──────┴──────┴──────┴──────┘
                      ┌──────┬──────┬──────┐     ┌──────┬──────┐
-                     │ Esc  │Shift │RClick│     │Shift │  0   │
+                     │[HOLD]│Shift │RClick│     │Shift │  0   │
                      └──────┼──────┼──────┤     ├──────┼──────┘
-                            │[HOLD]│Click │     │Enter │
+                            │ Esc  │Click │     │Enter │
                             └──────┴──────┘     └──────┘
 ```
 
