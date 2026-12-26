@@ -1,7 +1,7 @@
 # Custom 3x6 keymap
 
 Layout for a custom wireless split board with a trackball on the right half: 41 keys, 3x6 on each side, three
-thumb keys on the left and two on the right. The layout for the current 4x6 Charybdis is on the `coding-layers`
+thumb keys on the left (two above one) and two in a row on the right. The layout for the current 4x6 Charybdis is on the `coding-layers`
 branch.
 
 A layer is a second set of meanings for the same keys, active while you hold a thumb key.
@@ -16,11 +16,11 @@ A layer is a second set of meanings for the same keys, active while you hold a t
 ├──────┼──────┼──────┼──────┼──────┼──────┤     ├──────┼──────┼──────┼──────┼──────┼──────┤
 │ Ctrl │  Z   │  X   │  C   │  V   │  B   │     │  N   │  M   │  ,   │  .   │  /   │  -   │
 └──────┴──────┴──────┴──────┴──────┴──────┘     └──────┴──────┴──────┴──────┴──────┴──────┘
-                     ┌──────┬──────┐                   ┌──────┐
-                     │Es/NAV│Click │                   │Sp/SYM│
-                     └──────┼──────┤            ┌──────┼──────┘
-                            │Bk/NUM│            │Enter │
-                            └──────┘            └──────┘
+                     ┌──────┬──────┐            ┌──────┬──────┐
+                     │Es/NAV│Click │            │Enter │Sp/SYM│
+                     └──────┼──────┤            └──────┴──────┘
+                            │Bk/NUM│
+                            └──────┘
 ```
 
 - `A/Shft`, `S/Ctl`, `D/Opt`, `F/Cmd` and `J/Cmd`, `K/Opt`, `L/Ctl`, `;/Shft`: tap for the key, hold for the
@@ -46,11 +46,11 @@ A layer is a second set of meanings for the same keys, active while you hold a t
 ├──────┼──────┼──────┼──────┼──────┼──────┤     ├──────┼──────┼──────┼──────┼──────┼──────┤
 │ Ctrl │      │      │  [   │  ]   │  \   │     │      │  :   │      │      │  "   │      │
 └──────┴──────┴──────┴──────┴──────┴──────┘     └──────┴──────┴──────┴──────┴──────┴──────┘
-                     ┌──────┬──────┐                   ┌──────┐
-                     │ Esc  │Click │                   │[HOLD]│
-                     └──────┼──────┤            ┌──────┼──────┘
-                            │ Bksp │            │Enter │
-                            └──────┘            └──────┘
+                     ┌──────┬──────┐            ┌──────┬──────┐
+                     │ Esc  │Click │            │Enter │[HOLD]│
+                     └──────┼──────┤            └──────┴──────┘
+                            │ Bksp │
+                            └──────┘
 ```
 
 - `(` and `)` are on O and P.
@@ -68,11 +68,11 @@ A layer is a second set of meanings for the same keys, active while you hold a t
 ├──────┼──────┼──────┼──────┼──────┼──────┤     ├──────┼──────┼──────┼──────┼──────┼──────┤
 │ Ctrl │      │      │      │      │      │     │      │      │      │      │      │      │
 └──────┴──────┴──────┴──────┴──────┴──────┘     └──────┴──────┴──────┴──────┴──────┴──────┘
-                     ┌──────┬──────┐                   ┌──────┐
-                     │[HOLD]│Click │                   │ Tab  │
-                     └──────┼──────┤            ┌──────┼──────┘
-                            │ Bksp │            │Enter │
-                            └──────┘            └──────┘
+                     ┌──────┬──────┐            ┌──────┬──────┐
+                     │[HOLD]│Click │            │Enter │ Tab  │
+                     └──────┼──────┤            └──────┴──────┘
+                            │ Bksp │
+                            └──────┘
 ```
 
 - Arrows are on H J K L, as in vim. The key above each one goes further the same way: Home, Page Down,
@@ -91,11 +91,11 @@ A layer is a second set of meanings for the same keys, active while you hold a t
 ├──────┼──────┼──────┼──────┼──────┼──────┤     ├──────┼──────┼──────┼──────┼──────┼──────┤
 │ Ctrl │      │      │      │      │      │     │  .   │  1   │  2   │  3   │  =   │      │
 └──────┴──────┴──────┴──────┴──────┴──────┘     └──────┴──────┴──────┴──────┴──────┴──────┘
-                     ┌──────┬──────┐                   ┌──────┐
-                     │ Esc  │Click │                   │  0   │
-                     └──────┼──────┤            ┌──────┼──────┘
-                            │[HOLD]│            │Enter │
-                            └──────┘            └──────┘
+                     ┌──────┬──────┐            ┌──────┬──────┐
+                     │ Esc  │Click │            │Enter │  0   │
+                     └──────┼──────┤            └──────┴──────┘
+                            │[HOLD]│
+                            └──────┘
 ```
 
 - The right hand is a number pad, with 0 on the right thumb and `/ * - + . =` around the digits.
