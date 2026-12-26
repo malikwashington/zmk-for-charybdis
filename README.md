@@ -85,7 +85,7 @@ A layer is a second set of meanings for the same keys, active while you hold a t
 
 ```text
 ┌──────┬──────┬──────┬──────┬──────┬──────┐     ┌──────┬──────┬──────┬──────┬──────┬──────┐
-│      │ BT1  │ BT2  │ BT3  │      │      │     │  /   │  7   │  8   │  9   │  *   │BTclr │
+│      │      │      │      │      │      │     │  /   │  7   │  8   │  9   │  *   │      │
 ├──────┼──────┼──────┼──────┼──────┼──────┤     ├──────┼──────┼──────┼──────┼──────┼──────┤
 │ Esc  │Shift │ Ctrl │RC/Opt│Cl/Cmd│      │     │  -   │  4   │  5   │  6   │  +   │      │
 ├──────┼──────┼──────┼──────┼──────┼──────┤     ├──────┼──────┼──────┼──────┼──────┼──────┤
@@ -102,8 +102,13 @@ A layer is a second set of meanings for the same keys, active while you hold a t
 - The trackball moves the pointer at half speed while this is held. Tap F to click, D to right-click.
 - `RC/Opt`, `Cl/Cmd`: tap for the mouse button, hold for the modifier. With `Shift` and `Ctrl` that puts all four
   modifiers where they are on the base layer, so Cmd + 7 is hold F, press U. Drag with the `Click` thumb key.
-- `BT1` to `BT3` pick a paired computer.
-- `BTclr`, which erases a pairing, is in the far top corner, on the other hand from the `BT` keys.
+
+## Bluetooth (hold Backspace and Esc together, left thumb)
+
+- Q, W and E pick paired computer 1, 2 or 3.
+- `\` (top right) erases the pairing for the computer in use.
+- If the keyboard shows as connected but nothing types and the pointer won't move, it is on another computer's
+  slot. Pick slot 1 again.
 
 ## Setting up the custom board
 
