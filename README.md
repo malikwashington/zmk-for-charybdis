@@ -17,18 +17,18 @@ A layer is a second set of meanings for the same keys, active while you hold a t
 │ Ctrl │  Z   │  X   │  C   │  V   │  B   │     │  N   │  M   │  ,   │  .   │  /   │  -   │
 └──────┴──────┴──────┴──────┴──────┴──────┘     └──────┴──────┴──────┴──────┴──────┴──────┘
                      ┌──────┬──────┐            ┌──────┬──────┐
-                     │Bk/NUM│Click │            │Enter │Sp/SYM│
+                     │Bk/NAV│Click │            │Enter │Sp/SYM│
                      └──────┼──────┤            └──────┴──────┘
-                            │Es/NAV│
+                            │Es/NUM│
                             └──────┘
 ```
 
 - `A/Shft`, `S/Ctl`, `D/Opt`, `F/Cmd` and `J/Cmd`, `K/Opt`, `L/Ctl`, `;/Shft`: tap for the key, hold for the
   modifier. Use the hand opposite the letter you want: Cmd + C is hold J, press C. To repeat a letter, tap it, then hold it.
 - `Sp/SYM`: tap for Space, hold for the symbol layer.
-- `Bk/NUM`: tap for Backspace, hold for the number pad. Tap then hold to repeat Backspace.
+- `Bk/NAV`: tap for Backspace, hold for the navigation layer. Tap then hold to repeat Backspace.
 - `Click` is the left mouse button. Right-click is on NUM.
-- `Es/NAV`: tap for Esc, hold for the navigation layer.
+- `Es/NUM`: tap for Esc, hold for the number pad.
 - `A/Shft` and `;/Shft` go by time alone: held for 0.2 s they are Shift, let go sooner they type their tap. Keys
   pressed meanwhile wait, then come out with the right case.
 - The other holds only work after a short pause in typing: 0.2 s since the last key for the layer keys, 0.25 s for the
@@ -58,7 +58,7 @@ A layer is a second set of meanings for the same keys, active while you hold a t
 - `{ }` and `[ ]` are under the left middle and index fingers.
 - `;` `,` `.` `/` and their shifted versions stay on the base layer.
 
-## NAV (hold Esc, left thumb)
+## NAV (hold Backspace, left thumb)
 
 ```text
 ┌──────┬──────┬──────┬──────┬──────┬──────┐     ┌──────┬──────┬──────┬──────┬──────┬──────┐
@@ -69,9 +69,9 @@ A layer is a second set of meanings for the same keys, active while you hold a t
 │ Ctrl │      │      │      │      │      │     │      │      │      │      │      │      │
 └──────┴──────┴──────┴──────┴──────┴──────┘     └──────┴──────┴──────┴──────┴──────┴──────┘
                      ┌──────┬──────┐            ┌──────┬──────┐
-                     │ Bksp │Click │            │Enter │ Tab  │
+                     │[HOLD]│Click │            │Enter │ Tab  │
                      └──────┼──────┤            └──────┴──────┘
-                            │[HOLD]│
+                            │ Esc  │
                             └──────┘
 ```
 
@@ -81,7 +81,7 @@ A layer is a second set of meanings for the same keys, active while you hold a t
 - Space is Tab here. With Cmd (F) held as well, it switches apps.
 - The left home row holds Shift, Ctrl, Opt and Cmd, so Cmd + arrow and Shift + Opt + arrow are easy.
 
-## NUM (hold Backspace, left thumb)
+## NUM (hold Esc, left thumb)
 
 ```text
 ┌──────┬──────┬──────┬──────┬──────┬──────┐     ┌──────┬──────┬──────┬──────┬──────┬──────┐
@@ -92,9 +92,9 @@ A layer is a second set of meanings for the same keys, active while you hold a t
 │ Ctrl │      │      │      │      │      │     │  .   │  1   │  2   │  3   │  =   │      │
 └──────┴──────┴──────┴──────┴──────┴──────┘     └──────┴──────┴──────┴──────┴──────┴──────┘
                      ┌──────┬──────┐            ┌──────┬──────┐
-                     │[HOLD]│Click │            │Enter │  0   │
+                     │ Bksp │Click │            │Enter │  0   │
                      └──────┼──────┤            └──────┴──────┘
-                            │ Esc  │
+                            │[HOLD]│
                             └──────┘
 ```
 
