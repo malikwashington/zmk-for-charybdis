@@ -12,7 +12,7 @@ and symbol can be typed without the number row or the outer columns, to try out 
 ├──────┼──────┼──────┼──────┼──────┼──────┤     ├──────┼──────┼──────┼──────┼──────┼──────┤
 │ Tab  │  Q   │  W   │  E   │  R   │  T   │     │  Y   │  U   │  I   │  O   │  P   │  \   │
 ├──────┼──────┼──────┼──────┼──────┼──────┤     ├──────┼──────┼──────┼──────┼──────┼──────┤
-│ Esc  │  A   │S/Ctl │D/Opt │F/Cmd │  G   │     │  H   │J/Cmd │K/Opt │L/Ctl │  ;   │  '   │
+│ Esc  │A/Shft│S/Ctl │D/Opt │F/Cmd │  G   │     │  H   │J/Cmd │K/Opt │L/Ctl │;/Shft│  '   │
 ├──────┼──────┼──────┼──────┼──────┼──────┤     ├──────┼──────┼──────┼──────┼──────┼──────┤
 │ Ctrl │  Z   │  X   │  C   │  V   │  B   │     │  N   │  M   │  ,   │  .   │  /   │  -   │
 └──────┴──────┴──────┴──────┴──────┴──────┘     └──────┴──────┴──────┴──────┴──────┴──────┘
@@ -23,14 +23,14 @@ and symbol can be typed without the number row or the outer columns, to try out 
                             └──────┴──────┘     └──────┘
 ```
 
-- `S/Ctl`, `D/Opt`, `F/Cmd` and `J/Cmd`, `K/Opt`, `L/Ctl`: tap for the letter, hold for the modifier. Use the hand
-  opposite the letter you want: Cmd + C is hold J, press C. To repeat a letter, tap it, then hold it.
-- Each thumb has a Shift, so capitals can use the hand opposite the letter.
+- `A/Shft`, `S/Ctl`, `D/Opt`, `F/Cmd` and `J/Cmd`, `K/Opt`, `L/Ctl`, `;/Shft`: tap for the key, hold for the
+  modifier. Use the hand opposite the letter you want: Cmd + C is hold J, press C. To repeat a letter, tap it, then hold it.
+- Each thumb also has a Shift, with no pause needed, so capitals can use the hand opposite the letter.
 - `Sp/SYM`: tap for Space, hold for the symbol layer.
 - `Bk/NUM`: tap for Backspace, hold for the number pad. Tap then hold to repeat Backspace.
 - `Es/NAV`: tap for Esc, hold for the navigation layer.
 - Holds only work after a short pause in typing: 0.2 s since the last key for the layer keys, 0.25 s for the
-  letter modifiers. Pressed sooner than that, they always type their tap.
+  home row modifiers. Pressed sooner than that, they always type their tap.
 - **Caps word: press F and J together.** Letters come out as capitals until you press Space, Enter or almost
   any other key. Letters, digits, `_` and Backspace keep it on, so `MAX_RETRY_2` works in one go. `-` ends it.
 
@@ -111,7 +111,7 @@ and symbol can be typed without the number row or the outer columns, to try out 
 | Board | What goes away | What it takes |
 |---|---|---|
 | 3x6 | Number row | A new place for the Bluetooth keys; digits are on NUM |
-| 3x5 | Number row and both outer columns | The same; Shift is on the thumbs, Ctrl on the home row, the rest on SYM and NAV |
+| 3x5 | Number row and both outer columns | The same; Shift is on the thumbs and home row, Ctrl on the home row, the rest on SYM and NAV |
 
 Smaller boards usually have fewer thumb keys too, so Enter and the mouse buttons may go too. Enter is also
 on NAV, and the mouse buttons are also on NUM.
