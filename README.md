@@ -88,7 +88,7 @@ A layer is a second set of meanings for the same keys, active while you hold a t
 ┌──────┬──────┬──────┬──────┬──────┐     ┌──────┬──────┬──────┬──────┬──────┐
 │ BT1  │ BT2  │ BT3  │      │      │     │  /   │  7   │  8   │  9   │  *   │
 ├──────┼──────┼──────┼──────┼──────┤     ├──────┼──────┼──────┼──────┼──────┤
-│      │      │RClick│Click │      │     │  -   │  4   │  5   │  6   │  +   │
+│Shift │ Ctrl │RC/Opt│Cl/Cmd│      │     │  -   │  4   │  5   │  6   │  +   │
 ├──────┼──────┼──────┼──────┼──────┤     ├──────┼──────┼──────┼──────┼──────┤
 │BTclr │      │      │      │      │     │  .   │  1   │  2   │  3   │  =   │
 └──────┴──────┴──────┴──────┴──────┘     └──────┴──────┴──────┴──────┴──────┘
@@ -100,7 +100,9 @@ A layer is a second set of meanings for the same keys, active while you hold a t
 ```
 
 - The right hand is a number pad, with 0 on the right thumb and `/ * - + . =` around the digits.
-- The trackball moves the pointer at half speed while this is held. Click with F, right-click with D.
+- The trackball moves the pointer at half speed while this is held. Tap F to click, D to right-click.
+- `RC/Opt`, `Cl/Cmd`: tap for the mouse button, hold for the modifier. With `Shift` and `Ctrl` that puts all four
+  modifiers where they are on the base layer, so Cmd + 7 is hold F, press U. Drag with the `Click` thumb key.
 - `BT1` to `BT3` pick a paired computer.
 - `BTclr`, which erases a pairing, is on Z, two rows away from the `BT` keys.
 
