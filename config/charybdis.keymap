@@ -171,8 +171,8 @@
 &none      &kp Q   &kp W   &kp E   &kp R   &kp T     &kp Y   &kp U   &kp I      &kp O    &kp P     &none
 &none      &hsl LSHFT A  &hml LCTRL S  &hml LALT D  &hml LGUI F  &kp G    &kp H  &hmr RGUI J  &hmr RALT K  &hmr RCTRL L  &hsr RSHFT SEMI  &none
 &none      &kp Z   &kp X   &kp C   &kp V   &kp B     &kp N   &kp M   &kp COMMA  &kp DOT  &kp FSLH  &none
-                   &lt NAV ESC   &mkp MB1   &none      &kp ENTER  &lt SYM SPACE
-                             &lt NUM BSPC  &none      &none
+                   &lt NUM BSPC  &mkp MB1   &none      &kp ENTER  &lt SYM SPACE
+                             &lt NAV ESC   &none      &none
             >;
 
             sensor-bindings = <&scroll_vertical_encoder &scroll_vertical_encoder>;

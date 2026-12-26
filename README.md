@@ -17,9 +17,9 @@ A layer is a second set of meanings for the same keys, active while you hold a t
 │  Z   │  X   │  C   │  V   │  B   │     │  N   │  M   │  ,   │  .   │  /   │
 └──────┴──────┴──────┴──────┴──────┘     └──────┴──────┴──────┴──────┴──────┘
               ┌──────┬──────┐            ┌──────┬──────┐
-              │Es/NAV│Click │            │Enter │Sp/SYM│
+              │Bk/NUM│Click │            │Enter │Sp/SYM│
               └──────┼──────┤            └──────┴──────┘
-                     │Bk/NUM│
+                     │Es/NAV│
                      └──────┘
 ```
 
@@ -47,9 +47,9 @@ A layer is a second set of meanings for the same keys, active while you hold a t
 │      │      │  [   │  ]   │  \   │     │      │  :   │      │      │  "   │
 └──────┴──────┴──────┴──────┴──────┘     └──────┴──────┴──────┴──────┴──────┘
               ┌──────┬──────┐            ┌──────┬──────┐
-              │ Esc  │Click │            │Enter │[HOLD]│
+              │ Bksp │Click │            │Enter │[HOLD]│
               └──────┼──────┤            └──────┴──────┘
-                     │ Bksp │
+                     │ Esc  │
                      └──────┘
 ```
 
@@ -69,9 +69,9 @@ A layer is a second set of meanings for the same keys, active while you hold a t
 │      │      │      │      │      │     │      │      │      │      │      │
 └──────┴──────┴──────┴──────┴──────┘     └──────┴──────┴──────┴──────┴──────┘
               ┌──────┬──────┐            ┌──────┬──────┐
-              │[HOLD]│Click │            │Enter │ Tab  │
+              │ Bksp │Click │            │Enter │ Tab  │
               └──────┼──────┤            └──────┴──────┘
-                     │ Bksp │
+                     │[HOLD]│
                      └──────┘
 ```
 
@@ -93,9 +93,9 @@ A layer is a second set of meanings for the same keys, active while you hold a t
 │BTclr │      │      │      │      │     │  .   │  1   │  2   │  3   │  =   │
 └──────┴──────┴──────┴──────┴──────┘     └──────┴──────┴──────┴──────┴──────┘
               ┌──────┬──────┐            ┌──────┬──────┐
-              │ Esc  │Click │            │Enter │  0   │
+              │[HOLD]│Click │            │Enter │  0   │
               └──────┼──────┤            └──────┴──────┘
-                     │[HOLD]│
+                     │ Esc  │
                      └──────┘
 ```
 
