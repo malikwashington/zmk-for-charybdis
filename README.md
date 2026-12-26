@@ -29,8 +29,10 @@ and symbol can be typed without the number row or the outer columns, to try out 
 - `Sp/SYM`: tap for Space, hold for the symbol layer.
 - `Bk/NUM`: tap for Backspace, hold for the number pad. Tap then hold to repeat Backspace.
 - `Es/NAV`: tap for Esc, hold for the navigation layer.
-- Holds only work after a short pause in typing: 0.2 s since the last key for the layer keys, 0.25 s for the
-  home row modifiers. Pressed sooner than that, they always type their tap.
+- `A/Shft` and `;/Shft` go by time alone: held for 0.2 s they are Shift, let go sooner they type their tap. Keys
+  pressed meanwhile wait, then come out with the right case.
+- The other holds only work after a short pause in typing: 0.2 s since the last key for the layer keys, 0.25 s for the
+  home row Ctrl, Opt and Cmd. Pressed sooner than that, they always type their tap.
 - **Caps word: press F and J together.** Letters come out as capitals until you press Space, Enter or almost
   any other key. Letters, digits, `_` and Backspace keep it on, so `MAX_RETRY_2` works in one go. `-` ends it.
 
@@ -71,7 +73,7 @@ and symbol can be typed without the number row or the outer columns, to try out 
 │ Ctrl │      │      │      │      │      │     │      │      │      │      │      │      │
 └──────┴──────┴──────┴──────┴──────┴──────┘     └──────┴──────┴──────┴──────┴──────┴──────┘
                      ┌──────┬──────┬──────┐     ┌──────┬──────┐
-                     │[HOLD]│Shift │RClick│     │Shift │Space │
+                     │[HOLD]│Shift │RClick│     │Shift │ Tab  │
                      └──────┼──────┼──────┤     ├──────┼──────┘
                             │ Bksp │Click │     │Enter │
                             └──────┴──────┘     └──────┘
@@ -80,6 +82,7 @@ and symbol can be typed without the number row or the outer columns, to try out 
 - Arrows are on H J K L, as in vim. The key above each one goes further the same way: Home, Page Down,
   Page Up, End.
 - The trackball scrolls while this is held.
+- Space is Tab here. With Cmd (F) held as well, it switches apps.
 - The left home row holds Shift, Ctrl, Opt and Cmd, so Cmd + arrow and Shift + Opt + arrow are easy.
 
 ## NUM (hold Backspace, left thumb)
