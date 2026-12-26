@@ -12,6 +12,7 @@
 #define NAV 1 // the trackball scrolls on layer 1: scroll-layers in charybdis_right.overlay
 #define SYM 2
 #define NUM 3 // the pointer runs at half speed on layer 3: snipe-layers, same file
+#define BT 4 // NAV and NUM held together
 
 
 
@@ -157,6 +158,15 @@
         };
     };
 
+    conditional_layers {
+        compatible = "zmk,conditional-layers";
+
+        bluetooth_keys {
+            if-layers = <NAV NUM>;
+            then-layer = <BT>;
+        };
+    };
+
     combos {
         compatible = "zmk,combos";
 
@@ -216,12 +226,25 @@
         num {
             display-name = "Num";
             bindings = <
-&none      &bt BT_SEL 0  &bt BT_SEL 1  &bt BT_SEL 2  &none   &none      &none      &none   &none   &none   &none      &bt BT_CLR
+&none      &none         &none         &none         &none   &none      &none      &none   &none   &none   &none      &none
 &none      &none         &none         &none         &none   &none      &kp FSLH   &kp N7  &kp N8  &kp N9  &kp STAR   &none
 &kp ESC    &kp LSHFT     &kp LCTRL     &hmc LALT MB2  &hmc LGUI MB1  &none    &kp MINUS  &kp N4  &kp N5  &kp N6  &kp PLUS   &none
 &kp LCTRL  &none         &none         &none         &none   &none      &kp DOT    &kp N1  &kp N2  &kp N3  &kp EQUAL  &none
                                        &trans        &trans  &trans     &trans     &kp N0
                                                      &trans  &trans     &trans
+            >;
+        };
+
+        // Out of the way so a slip on NUM can't move the keyboard to another computer or erase a pairing.
+        bluetooth {
+            display-name = "BT";
+            bindings = <
+&none  &bt BT_SEL 0  &bt BT_SEL 1  &bt BT_SEL 2  &none  &none  &none  &none  &none  &none  &none  &bt BT_CLR
+&none  &none         &none         &none         &none  &none  &none  &none  &none  &none  &none  &none
+&none  &none         &none         &none         &none  &none  &none  &none  &none  &none  &none  &none
+&none  &none         &none         &none         &none  &none  &none  &none  &none  &none  &none  &none
+                   &trans  &trans  &trans   &trans  &trans
+                           &trans  &trans   &trans
             >;
         };
     };
