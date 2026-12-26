@@ -1,8 +1,8 @@
-# Charybdis 3x6 keymap
+# Custom 3x6 keymap
 
-ZMK firmware config for a 3x6 layout with five thumb keys, laid out for coding. It runs on a 4x6 wireless split
-Charybdis (trackball on the right half) with the number row and three thumb keys switched off, to try the layout
-before moving to a smaller board. The full 4x6 layout is on the `coding-layers` branch.
+Layout for a custom wireless split board with a trackball on the right half: 41 keys, 3x6 on each side, three
+thumb keys on the left and two on the right. The layout for the current 4x6 Charybdis is on the `coding-layers`
+branch.
 
 A layer is a second set of meanings for the same keys, active while you hold a thumb key.
 
@@ -103,10 +103,10 @@ A layer is a second set of meanings for the same keys, active while you hold a t
 - `BT1` to `BT3` pick a paired computer.
 - `BTclr`, which erases a pairing, is in the far top corner, on the other hand from the `BT` keys.
 
-## Moving to a real 3x6
+## Setting up the custom board
 
-The thumbs need three keys on the left and two on the right, which is what a standard Charybdis Mini has, in a
-row rather than this shape. A different board also needs its own hardware definition; only the layout carries over.
+The board files here are still the 4x6 Charybdis ones, with the number row and three thumb keys set to `&none`.
+The new board needs its own: controller, key wiring and trackball sensor. The layers above carry over as they are.
 
 ## Changing it
 
