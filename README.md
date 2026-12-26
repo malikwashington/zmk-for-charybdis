@@ -17,9 +17,9 @@ and symbol can be typed without the number row or the outer columns, to try out 
 │ Ctrl │  Z   │  X   │  C   │  V   │  B   │     │  N   │  M   │  ,   │  .   │  /   │  -   │
 └──────┴──────┴──────┴──────┴──────┴──────┘     └──────┴──────┴──────┴──────┴──────┴──────┘
                      ┌──────┬──────┬──────┐     ┌──────┬──────┐
-                     │Bk/NUM│Shift │RClick│     │Shift │Sp/SYM│
+                     │Bk/NAV│Shift │RClick│     │Shift │Sp/SYM│
                      └──────┼──────┼──────┤     ├──────┼──────┘
-                            │Es/NAV│Click │     │Enter │
+                            │Es/NUM│Click │     │Enter │
                             └──────┴──────┘     └──────┘
 ```
 
@@ -27,8 +27,8 @@ and symbol can be typed without the number row or the outer columns, to try out 
   modifier. Use the hand opposite the letter you want: Cmd + C is hold J, press C. To repeat a letter, tap it, then hold it.
 - Each thumb also has a Shift, with no pause needed, so capitals can use the hand opposite the letter.
 - `Sp/SYM`: tap for Space, hold for the symbol layer.
-- `Bk/NUM`: tap for Backspace, hold for the number pad. Tap then hold to repeat Backspace.
-- `Es/NAV`: tap for Esc, hold for the navigation layer.
+- `Bk/NAV`: tap for Backspace, hold for the navigation layer. Tap then hold to repeat Backspace.
+- `Es/NUM`: tap for Esc, hold for the number pad.
 - `A/Shft` and `;/Shft` go by time alone: held for 0.2 s they are Shift, let go sooner they type their tap. Keys
   pressed meanwhile wait, then come out with the right case.
 - The other holds only work after a short pause in typing: 0.2 s since the last key for the layer keys, 0.25 s for the
@@ -60,7 +60,7 @@ and symbol can be typed without the number row or the outer columns, to try out 
 - `{ }` and `[ ]` are under the left middle and index fingers.
 - `;` `,` `.` `/` and their shifted versions stay on the base layer.
 
-## NAV (hold Esc, left thumb)
+## NAV (hold Backspace, left thumb)
 
 ```text
 ┌──────┬──────┬──────┬──────┬──────┬──────┐     ┌──────┬──────┬──────┬──────┬──────┬──────┐
@@ -73,9 +73,9 @@ and symbol can be typed without the number row or the outer columns, to try out 
 │ Ctrl │      │      │      │      │      │     │      │      │      │      │      │      │
 └──────┴──────┴──────┴──────┴──────┴──────┘     └──────┴──────┴──────┴──────┴──────┴──────┘
                      ┌──────┬──────┬──────┐     ┌──────┬──────┐
-                     │ Bksp │Shift │RClick│     │Shift │ Tab  │
+                     │[HOLD]│Shift │RClick│     │Shift │ Tab  │
                      └──────┼──────┼──────┤     ├──────┼──────┘
-                            │[HOLD]│Click │     │Enter │
+                            │ Esc  │Click │     │Enter │
                             └──────┴──────┘     └──────┘
 ```
 
@@ -85,7 +85,7 @@ and symbol can be typed without the number row or the outer columns, to try out 
 - Space is Tab here. With Cmd (F) held as well, it switches apps.
 - The left home row holds Shift, Ctrl, Opt and Cmd, so Cmd + arrow and Shift + Opt + arrow are easy.
 
-## NUM (hold Backspace, left thumb)
+## NUM (hold Esc, left thumb)
 
 ```text
 ┌──────┬──────┬──────┬──────┬──────┬──────┐     ┌──────┬──────┬──────┬──────┬──────┬──────┐
@@ -98,9 +98,9 @@ and symbol can be typed without the number row or the outer columns, to try out 
 │ Ctrl │      │      │      │      │      │     │  .   │  1   │  2   │  3   │  =   │      │
 └──────┴──────┴──────┴──────┴──────┴──────┘     └──────┴──────┴──────┴──────┴──────┴──────┘
                      ┌──────┬──────┬──────┐     ┌──────┬──────┐
-                     │[HOLD]│Shift │RClick│     │Shift │  0   │
+                     │ Bksp │Shift │RClick│     │Shift │  0   │
                      └──────┼──────┼──────┤     ├──────┼──────┘
-                            │ Esc  │Click │     │Enter │
+                            │[HOLD]│Click │     │Enter │
                             └──────┴──────┘     └──────┘
 ```
 
