@@ -1,33 +1,33 @@
-# Charybdis 4x6 keymap
+# Charybdis 3x6 keymap
 
-ZMK firmware config for a wireless split Charybdis with the trackball on the right half, laid out for coding.
-A layer is a second set of meanings for the same keys, active while you hold a thumb key. Every letter, digit
-and symbol can be typed without the number row or the outer columns, to try out a 3x6 or 3x5 layout.
+ZMK firmware config for a 3x6 layout with five thumb keys, laid out for coding. It runs on a 4x6 wireless split
+Charybdis (trackball on the right half) with the number row and three thumb keys switched off, to try the layout
+before moving to a smaller board. The full 4x6 layout is on the `coding-layers` branch.
+
+A layer is a second set of meanings for the same keys, active while you hold a thumb key.
 
 ## Base
 
 ```text
 ┌──────┬──────┬──────┬──────┬──────┬──────┐     ┌──────┬──────┬──────┬──────┬──────┬──────┐
-│ Esc  │  1   │  2   │  3   │  4   │  5   │     │  6   │  7   │  8   │  9   │  0   │ Bksp │
-├──────┼──────┼──────┼──────┼──────┼──────┤     ├──────┼──────┼──────┼──────┼──────┼──────┤
 │ Tab  │  Q   │  W   │  E   │  R   │  T   │     │  Y   │  U   │  I   │  O   │  P   │  \   │
 ├──────┼──────┼──────┼──────┼──────┼──────┤     ├──────┼──────┼──────┼──────┼──────┼──────┤
 │ Esc  │A/Shft│S/Ctl │D/Opt │F/Cmd │  G   │     │  H   │J/Cmd │K/Opt │L/Ctl │;/Shft│  '   │
 ├──────┼──────┼──────┼──────┼──────┼──────┤     ├──────┼──────┼──────┼──────┼──────┼──────┤
 │ Ctrl │  Z   │  X   │  C   │  V   │  B   │     │  N   │  M   │  ,   │  .   │  /   │  -   │
 └──────┴──────┴──────┴──────┴──────┴──────┘     └──────┴──────┴──────┴──────┴──────┴──────┘
-                     ┌──────┬──────┬──────┐     ┌──────┬──────┐
-                     │Es/NAV│Shift │RClick│     │Shift │Sp/SYM│
-                     └──────┼──────┼──────┤     ├──────┼──────┘
-                            │Bk/NUM│Click │     │Enter │
-                            └──────┴──────┘     └──────┘
+                     ┌──────┬──────┐                   ┌──────┐
+                     │Es/NAV│Click │                   │Sp/SYM│
+                     └──────┼──────┤            ┌──────┼──────┘
+                            │Bk/NUM│            │Enter │
+                            └──────┘            └──────┘
 ```
 
 - `A/Shft`, `S/Ctl`, `D/Opt`, `F/Cmd` and `J/Cmd`, `K/Opt`, `L/Ctl`, `;/Shft`: tap for the key, hold for the
   modifier. Use the hand opposite the letter you want: Cmd + C is hold J, press C. To repeat a letter, tap it, then hold it.
-- Each thumb also has a Shift, with no pause needed, so capitals can use the hand opposite the letter.
 - `Sp/SYM`: tap for Space, hold for the symbol layer.
 - `Bk/NUM`: tap for Backspace, hold for the number pad. Tap then hold to repeat Backspace.
+- `Click` is the left mouse button. Right-click is on NUM.
 - `Es/NAV`: tap for Esc, hold for the navigation layer.
 - `A/Shft` and `;/Shft` go by time alone: held for 0.2 s they are Shift, let go sooner they type their tap. Keys
   pressed meanwhile wait, then come out with the right case.
@@ -40,19 +40,17 @@ and symbol can be typed without the number row or the outer columns, to try out 
 
 ```text
 ┌──────┬──────┬──────┬──────┬──────┬──────┐     ┌──────┬──────┬──────┬──────┬──────┬──────┐
-│      │      │      │      │      │      │     │      │      │      │      │      │      │
-├──────┼──────┼──────┼──────┼──────┼──────┤     ├──────┼──────┼──────┼──────┼──────┼──────┤
 │      │  !   │  @   │  #   │  $   │  %   │     │  ^   │  &   │  *   │  (   │  )   │      │
 ├──────┼──────┼──────┼──────┼──────┼──────┤     ├──────┼──────┼──────┼──────┼──────┼──────┤
 │ Esc  │  `   │  ~   │  {   │  }   │  |   │     │  _   │  -   │  =   │  +   │  '   │      │
 ├──────┼──────┼──────┼──────┼──────┼──────┤     ├──────┼──────┼──────┼──────┼──────┼──────┤
 │ Ctrl │      │      │  [   │  ]   │  \   │     │      │  :   │      │      │  "   │      │
 └──────┴──────┴──────┴──────┴──────┴──────┘     └──────┴──────┴──────┴──────┴──────┴──────┘
-                     ┌──────┬──────┬──────┐     ┌──────┬──────┐
-                     │ Esc  │Shift │RClick│     │Shift │[HOLD]│
-                     └──────┼──────┼──────┤     ├──────┼──────┘
-                            │ Bksp │Click │     │Enter │
-                            └──────┴──────┘     └──────┘
+                     ┌──────┬──────┐                   ┌──────┐
+                     │ Esc  │Click │                   │[HOLD]│
+                     └──────┼──────┤            ┌──────┼──────┘
+                            │ Bksp │            │Enter │
+                            └──────┘            └──────┘
 ```
 
 - `(` and `)` are on O and P.
@@ -64,19 +62,17 @@ and symbol can be typed without the number row or the outer columns, to try out 
 
 ```text
 ┌──────┬──────┬──────┬──────┬──────┬──────┐     ┌──────┬──────┬──────┬──────┬──────┬──────┐
-│      │      │      │      │      │      │     │      │      │      │      │      │      │
-├──────┼──────┼──────┼──────┼──────┼──────┤     ├──────┼──────┼──────┼──────┼──────┼──────┤
 │ Caps │ Esc  │ Mute │ Vol- │ Vol+ │ Tab  │     │ Home │ PgDn │ PgUp │ End  │ Del  │      │
 ├──────┼──────┼──────┼──────┼──────┼──────┤     ├──────┼──────┼──────┼──────┼──────┼──────┤
 │ Esc  │Shift │ Ctrl │ Opt  │ Cmd  │      │     │  ←   │  ↓   │  ↑   │  →   │Enter │      │
 ├──────┼──────┼──────┼──────┼──────┼──────┤     ├──────┼──────┼──────┼──────┼──────┼──────┤
 │ Ctrl │      │      │      │      │      │     │      │      │      │      │      │      │
 └──────┴──────┴──────┴──────┴──────┴──────┘     └──────┴──────┴──────┴──────┴──────┴──────┘
-                     ┌──────┬──────┬──────┐     ┌──────┬──────┐
-                     │[HOLD]│Shift │RClick│     │Shift │ Tab  │
-                     └──────┼──────┼──────┤     ├──────┼──────┘
-                            │ Bksp │Click │     │Enter │
-                            └──────┴──────┘     └──────┘
+                     ┌──────┬──────┐                   ┌──────┐
+                     │[HOLD]│Click │                   │ Tab  │
+                     └──────┼──────┤            ┌──────┼──────┘
+                            │ Bksp │            │Enter │
+                            └──────┘            └──────┘
 ```
 
 - Arrows are on H J K L, as in vim. The key above each one goes further the same way: Home, Page Down,
@@ -89,35 +85,28 @@ and symbol can be typed without the number row or the outer columns, to try out 
 
 ```text
 ┌──────┬──────┬──────┬──────┬──────┬──────┐     ┌──────┬──────┬──────┬──────┬──────┬──────┐
-│      │ BT1  │ BT2  │ BT3  │      │      │     │      │      │      │      │      │BTclr │
-├──────┼──────┼──────┼──────┼──────┼──────┤     ├──────┼──────┼──────┼──────┼──────┼──────┤
-│      │      │      │      │      │      │     │  /   │  7   │  8   │  9   │  *   │      │
+│      │ BT1  │ BT2  │ BT3  │      │      │     │  /   │  7   │  8   │  9   │  *   │BTclr │
 ├──────┼──────┼──────┼──────┼──────┼──────┤     ├──────┼──────┼──────┼──────┼──────┼──────┤
 │ Esc  │      │      │RClick│Click │      │     │  -   │  4   │  5   │  6   │  +   │      │
 ├──────┼──────┼──────┼──────┼──────┼──────┤     ├──────┼──────┼──────┼──────┼──────┼──────┤
 │ Ctrl │      │      │      │      │      │     │  .   │  1   │  2   │  3   │  =   │      │
 └──────┴──────┴──────┴──────┴──────┴──────┘     └──────┴──────┴──────┴──────┴──────┴──────┘
-                     ┌──────┬──────┬──────┐     ┌──────┬──────┐
-                     │ Esc  │Shift │RClick│     │Shift │  0   │
-                     └──────┼──────┼──────┤     ├──────┼──────┘
-                            │[HOLD]│Click │     │Enter │
-                            └──────┴──────┘     └──────┘
+                     ┌──────┬──────┐                   ┌──────┐
+                     │ Esc  │Click │                   │  0   │
+                     └──────┼──────┤            ┌──────┼──────┘
+                            │[HOLD]│            │Enter │
+                            └──────┘            └──────┘
 ```
 
 - The right hand is a number pad, with 0 on the right thumb and `/ * - + . =` around the digits.
 - The trackball moves the pointer at half speed while this is held. Click with F, right-click with D.
 - `BT1` to `BT3` pick a paired computer.
-- `BTclr`, which erases a pairing, is in the far corner, away from the `BT` keys.
+- `BTclr`, which erases a pairing, is in the far top corner, on the other hand from the `BT` keys.
 
-## On a smaller board
+## Moving to a real 3x6
 
-| Board | What goes away | What it takes |
-|---|---|---|
-| 3x6 | Number row | A new place for the Bluetooth keys; digits are on NUM |
-| 3x5 | Number row and both outer columns | The same; Shift is on the thumbs and home row, Ctrl on the home row, the rest on SYM and NAV |
-
-Smaller boards usually have fewer thumb keys too, so Enter and the mouse buttons may go too. Enter is also
-on NAV, and the mouse buttons are also on NUM.
+The thumbs need three keys on the left and two on the right, which is what a standard Charybdis Mini has, in a
+row rather than this shape. A different board also needs its own hardware definition; only the layout carries over.
 
 ## Changing it
 
