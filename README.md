@@ -1,10 +1,29 @@
-# Custom 3x5 keymap
+# Calypso keymap
 
-Layout for a custom wireless split board with a trackball on the right half: 35 keys, 3x5 on each side, three
-thumb keys on the left (two above one) and two in a row on the right. The layout for the current 4x6 Charybdis is on the `coding-layers`
-branch, and a version with the outer columns is on `3x6`.
+Calypso is a custom wireless split keyboard with a trackball on the right thumb. This branch starts from the layout
+on `3x5`; the layout for the current 4x6 Charybdis is on `coding-layers`.
+
+**Not ready to install on Calypso.** The board files here are still the 4x6 Charybdis ones. See
+[What is left to do](#what-is-left-to-do).
+
+## The board
+
+Designed in Cosmos: [open the design](https://ryanis.cool/cosmos/beta#cm:CssBChISBBAQIBMSAiAAEgA4MUCe7gEKFhIFEJBLIBMSBhCgpwQgABIDELADOB0KHBIFEJBXIBMSBhCgswYgABIDELAPOAlAgJSHmAIKGhIFEJBjIBMSBhCgvwggABIDELAbOApAgOxUChoSBBAQIBMSBhCggAogABICEDA4HkCAjovgAgoZEhQIHRBAQKbyhAxI/Y+c/aCbAVCFAVDBBQodEhkICBBAKLQBMDZAka4wSL+NmLkBUJsCkAEoOC8YAEDohaCu8FVI3PCioAEKiQEKHRIZCIAQEMCAAkCAghhInpuop6B9UCpiA1N5bVBRChUSEBBAQIKAkANInpuop6B9UCNQowIKFBIQEEBAgYBsSJ6bqKegfVCaATgbCh4SGgiWgJIBEEAwyAFAgoSsFkiCk6j18JMGUJYBOBgYAiIKCMgBEMgBGAAgAEDLi/yf0DFIrZHcjcGTBgpzCh4SGgiAEBDAgAJAgYT8AUjwmYSvsDBQXGIDTmF2UDMKFRIQEEBAgYCYAUjwmYSvsDBQAVCWAQodEhgQwIACQIGA1AJI8JmEr7AwULwBYgNOdW1QmgEYAyIKCMgBEMgBGAAgAEDMi/yf0DFIrZHgjbGTBgrZAQoSEgQQECATEgIgABIAODJAne4BChkSBBAQIBMSCxCggAQgAGID4oyYEgIQMDgeCh8SBBAQIBMSCxCggAYgAGID4oylEgIQMDgKQICUh5gCCh0SBBAQIBMSCxCggAggAGID4oyDEgIQMDgJQIDsVAofEgQQECATEgsQoIAKIABiA+KHpxICEDA4HUCAjovgAgoZEhQIHRBAQKXyhAxI/Y+g/ZCbAVCFAVDCBQodEhkICBBAKLQBMDZAkq4wSL+NlMEBUJsCkAEoODAYAUDnhaCu8FVI3O6imAEYhCAiBhC+ASC8D1hRaAByBhDhApABK3jojby0wQmCAQoCAPsCwAJVhwEF).
+
+| | |
+|---|---|
+| Keys | 36: 3x5 plus three thumb keys on each side |
+| Trackball | 34 mm, right thumb, PMW3610 sensor |
+| Displays | nice!view on each half |
+| Controller | Lemon Wireless on each half |
+| Switches | MX, hot-swap |
+
+The large thumb key on each side is 2u: NAV on the left, SYM on the right.
 
 A layer is a second set of meanings for the same keys, active while you hold a thumb key.
+
+The drawings below are the `3x5` layout, which has two right thumb keys. Calypso has a third, not assigned yet, and its
+thumb keys sit differently.
 
 ## Base
 
@@ -111,13 +130,10 @@ A layer is a second set of meanings for the same keys, active while you hold a t
 - If the keyboard shows as connected but nothing types and the pointer won't move, it is on another computer's
   slot. Pick slot 1 again.
 
-## Setting up the custom board
+## What is left to do
 
-The board files here are still the 4x6 Charybdis ones, with the number row, outer columns and three thumb
-keys set to `&none`.
-The new board needs its own: controller, key wiring and trackball sensor. The layers above carry over as they are.
-
-A standard Charybdis Nano also has 35 keys, but its three left thumb keys are in a row.
+- Replace the Charybdis board files with Calypso's: controller, key wiring, trackball and displays.
+- Redraw the thumb keys and give the third right one a job.
 
 ## Changing it
 
