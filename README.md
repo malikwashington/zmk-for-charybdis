@@ -105,8 +105,8 @@ A layer is a second set of meanings for the same keys, active while you hold a t
 
 ## Bluetooth (hold Backspace and Esc together, left thumb)
 
-- Q, W and E pick paired computer 1, 2 or 3.
-- `\` (top right) erases the pairing for the computer in use.
+- H, J, K, L and `;` pick paired computer 1 to 5.
+- `/` erases the pairing for the computer in use.
 - If the keyboard shows as connected but nothing types and the pointer won't move, it is on another computer's
   slot. Pick slot 1 again.
 
